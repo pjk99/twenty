@@ -47,7 +47,7 @@
     "description": "Read LogBrew errors, slow traces, logs, and product analytics, and triage issues with consent.",
     "aboutDescription": null,
     "websiteUrl": "https://docs.logbrew.co/guides/mcp",
-    "logoUrl": "https://docs.logbrew.co/favicon-512.png",
+    "logoUrl": "https://twenty-icons.com/logbrew.co",
     "url": "https://logbrew.co/mcp",
     "version": "1.0.0"
   },
