@@ -39,6 +39,19 @@
     "version": "1.0.0"
   },
   {
+    "registryName": "co.logbrew/mcp",
+    "universalIdentifier": "b9bdd9ca-3acc-5013-9f59-8fb7872b6fc2",
+    "name": "logbrew",
+    "label": "LogBrew",
+    "author": "LogBrew",
+    "description": "Read LogBrew errors, slow traces, logs, and product analytics, and triage issues with consent.",
+    "aboutDescription": null,
+    "websiteUrl": "https://docs.logbrew.co/guides/mcp",
+    "logoUrl": "https://docs.logbrew.co/favicon-512.png",
+    "url": "https://logbrew.co/mcp",
+    "version": "1.0.0"
+  },
+  {
     "registryName": "com.notion/mcp",
     "universalIdentifier": "70f9b83b-95e1-5a00-9c50-772e6d26848f",
     "name": "notion",
